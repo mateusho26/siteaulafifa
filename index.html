@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FIFA World</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap"
+        rel="stylesheet">
+
+    <!-- ícones -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- inicial -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <i class="ph ph-soccer-ball"></i> FIFA World
+            </a>
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link">Início</a></li>
+                    <li><a href="#fifa26" class="nav-link">Recursos</a></li>
+                    <li><a href="#numeros" class="nav-link">Impacto</a></li>
+                    <li><a href="#noticias" class="nav-link">Eventos</a></li>
+                    <li><a href="#contato" class="nav-link">Contato</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button id="theme-toggle" class="icon-btn" aria-label="Trocar Tema">
+                    <i class="ph ph-moon"></i>
+                </button>
+                <a href="#contato" class="btn btn-primary d-none-mobile">Jogue Agora</a>
+                <button class="icon-btn menu-btn" id="menu-btn" aria-label="Abrir Menu">
+                    <i class="ph ph-list"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!--principal -->
+    <main>
+        <!--carrossel -->
+        <section id="home" class="hero">
+            <div id="carousel" class="carousel">
+                <!--foto1-->
+                <div class="carousel-slide active">
+                    <img src="img/fifa1.png" alt="FIFA Gameplay" class="carousel-bg">
+                    <div class="carousel-content container">
+                        <h1>Bem-vindo ao FIFA</h1>
+                        <p>O jogo de futebol mais jogado do mundo.</p>
+                        <a href="#fifa26" class="btn btn-primary">Conheça os Recursos</a>
+                    </div>
+                </div>
+                <!--a2-->
+                <div class="carousel-slide">
+                    <img src="img/fifa2.png" alt="Times FIFA" class="carousel-bg">
+                    <div class="carousel-content container">
+                        <h1>Monte seu time dos sonhos</h1>
+                        <p>Escolha entre clubes e seleções lendárias.</p>
+                        <a href="#numeros" class="btn btn-primary">Veja a quantidade</a>
+                    </div>
+                </div>
+                <!--a3-->
+                <div class="carousel-slide">
+                    <img src="img/fifa3.png" alt="Torneios FIFA" class="carousel-bg">
+                    <div class="carousel-content container">
+                        <h1>Participe de torneios épicos</h1>
+                        <p>Desafie amigos e conquiste títulos online.</p>
+                        <a href="#noticias" class="btn btn-primary">Notícias e eventos</a>
+                    </div>
+                </div>
+            </div>
+            <!--botão-->
+            <button class="carousel-control prev" id="btn-prev">
+                <i class="ph ph-caret-left"></i>
+            </button>
+            <button class="carousel-control next" id="btn-next">
+                <i class="ph ph-caret-right"></i>
+            </button>
+        </section>
+    </main>
+
+    <!--S-->
+    <script src="js/script.js"></script>
+</body>
+</html>
+
+<!-- Seção: FIFA 26 -->
+<section id="fifa26" class="section bg-alt">
+    <div class="container">
+        <div class="section-title">
+            <h2>Recursos do FIFA 26</h2>
+            <div class="line"></div>
+            <p>Descubra as principais novidades e modos de jogo
+                que tornam o FIFA 26 ainda mais emocionante.
+            </p>
+        </div>
+        <div class="grid grid-cards">
+            <article class="card">
+                <div class="card-icon-wrapper">
+                    <i class="ph ph-soccer-ball"></i>
+                </div>
+                <h3>Modo Carreira</h3>
+                <p>Gerencie seu clube, contrate jogadores e leve
+                   sua equipe ao topo das competições internacionais.
+                </p>
+                <a href="#" class="btn btn-outline">Detalhes</a>
+            </article>
+            <article class="card">
+                <div class="card-icon-wrapper">
+                    <i class="ph ph-trophy"></i>
+                </div>
+                <h3>Ultimate Team</h3>
+                <p>Monte seu time dos sonhos com cartas de jogadores,
+                   participe de torneios e desafie adversários online.
+                </p>
+                <a href="#" class="btn btn-outline">Detalhes</a>
+            </article>
+            <article class="card">
+                <div class="card-icon-wrapper">
+                    <i class="ph ph-game-controller"></i>
+                </div>
+                <h3>Novas Mecânicas</h3>
+                <p>Experimente jogabilidade mais realista, gráficos
+                   aprimorados e novas animações que elevam a imersão.
+                </p>
+                <a href="#" class="btn btn-outline">Detalhes</a>
+            </article>
+        </div>
+    </div>
+</section>
+<!--Números FIFA 26-->
+<section id="numeros" class="section stats-section">
+    <div class="container">
+        <div class="section-title title-light">
+            <h2>Impacto do FIFA 26</h2>
+            <div class="line"></div>
+        </div>
+        <div class="grid grid-stats">
+            <div class="stat-box">
+                <i class="ph ph-soccer-ball"></i>
+                <span class="stat-num" data-target="10000">0</span>
+                <p>Times Licenciados</p>
+            </div>
+            <div class="stat-box">
+                <i class="ph ph-users"></i>
+                <span class="stat-num" data-target="2000">0</span>
+                <p>Jogadores Escaneados em 3D</p>
+            </div>
+            <div class="stat-box">
+                <i class="ph ph-globe"></i>
+                <span class="stat-num" data-target="50">0</span>
+                <p>Ligas Oficiais</p>
+            </div>
+            <div class="stat-box">
+                <i class="ph ph-trophy"></i>
+                <span class="stat-num" data-target="30">0</span>
+                <p>Competições Exclusivas</p>
+            </div>
+        </div>
+    </div>
+</section>
+<!--SEÇÃO DE NOTÍCIAS E EVENTOS-->
+<!--Seção dividida em duas grandes colunas-->
+<section id="noticias-eventos" class="section">
+    <div class="container grid dual-layout">
+        <!--Coluna 1: Notícias-->
+        <div class="news-container" id="noticias">
+            <h3 class="box-title">Últimas da EA Sports</h3>
+            <!--Notícia 1-->
+            <article class="news-item">
+                <img src="img/fifa-news01.png" alt="Capa FIFA 26" class="news-img">
+                <div class="news-text">
+                    <h4>Capa oficial do FIFA 26</h4>
+                    <span class="news-date">11 de maio, 2026</span>
+                    <p>Confira a nova capa do EA Sports 26.
+                    </p>
+                </div>
+            </article>
+            <!--Notícia 2-->
+            <article class="news-item">
+                <img src="img/fifa-news02.png" alt="Ultimate Team" class="news-img">
+                <div class="news-text">
+                    <h4>Novidades no Ultimate Team</h4>
+                    <span class="news-date">20 de maio, 2026</span>
+                    <p>EA Sports anuncia novas cartas lendárias e
+                       eventos especiais para o modo Ultimate Team.
+                    </p>
+                </div>
+            </article>
+        </div>
+
+        <!--Coluna 2: Eventos-->
+        <div class="events-container" id="eventos">
+            <h3 class="box-title">Eventos Esportivos</h3>
+            <!--Evento 1-->
+            <article class="event-item">
+                <img src="img/fifa-event01.png" alt="Torneio FIFA" class="event-img">
+                <div class="event-text">
+                    <h4>Copa Mundial FIFA 26 eSports
+<!--Notícia 2-->
+<article class="news-item">
+    <img src="img/fifa-estadio.png" alt="Estádio FIFA 26" class="news-img">
+    <div class="news-text">
+        <h4>Novos Estádios no FIFA 26</h4>
+        <span class="news-date">11 de maio, 2026</span>
+        <p>EA Sports confirma a inclusão de arenas icônicas como
+           o Maracanã e Wembley totalmente remodelados.
+        </p>
+    </div>
+</article>
+</div>
+
+<!--Coluna 2 - Seção de eventos-->
+<div class="events-container" id="eventos">
+    <h3 class="box-title">Próximos Eventos</h3>
+
+    <!--Evento 1-->
+    <div class="event-item">
+        <div class="event-calendar">
+            <span class="day">25</span>
+            <span class="month">SET</span>
+        </div>
+        <div class="event-text">
+            <h4>Lançamento Oficial FIFA 27</h4>
+            <span class="event-meta">
+                <i class="ph ph-map-pin"></i> Estádio Virtual EA Arena |
+                <i class="ph ph-clock"></i> 19:30
+            </span>
+        </div>
+    </div>
+    <!--Fim do evento-->
+
+    <!--Evento 2-->
+    <div class="event-item">
+        <div class="event-calendar">
+            <span class="day">11</span>
+            <span class="month">JUN</span>
+        </div>
+        <div class="event-text">
+            <h4>Torneio Especial de COPA</h4>
+            <span class="event-meta">
+                <i class="ph ph-map-pin"></i> Online |
+                <i class="ph ph-clock"></i> 00:00
+            </span>
+        </div>
+    </div>
+    <!--Fim do evento-->
+</div>
+</div>
+</section>
+
+<!--Seção Contato-->
+<section class="section bg-alt" id="contato">
+    <div class="container grid contact-layout">
+        <div class="contact-info">
+            <h2>Pronto para jogar FIFA 26?</h2>
+            <p>Nossa equipe de suporte está pronta para tirar 
+                suas dúvidas sobre modos de jogo, competições e novidades.
+            </p>
+            <ul class="contact-list">
+                <li><i class="ph ph-envelope-simple"></i>
+                    suporte@ea.com
+                </li>
+                <li><i class="ph ph-phone"></i>
+                    +1 (650) 628-1500
+                </li>
+                <li><i class="ph ph-buildings"></i>
+                    Electronic Arts Inc. - 209 Redwood Shores Parkway,
+                    Redwood City, CA 94065, Estados Unidos
+                </li>
+                <li><i class="ph ph-globe"></i>
+                    help.ea.com/br
+                </li>
+            </ul>
+        </div>
+        <div class="contact-form">
+            <form onsubmit="return false;">
+                <div class="input-group">
+                    <label for="nome">Como devemos te chamar?</label>
+                    <input type="text" id="nome" placeholder="Seu nome completo">
+                </div>
+                <div class="input-group">
+                    <label for="email">E-mail para contato</label>
+                    <input type="email" id="email" placeholder="seu.melhor@email.com">
+                </div>
+                <div class="input-group">
+                    <label for="msg">Mensagem</label>
+                    <textarea id="msg" rows="4" placeholder="Digite sua mensagem"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary w-full">Enviar Mensagem</button>
+            </form>
+        </div>
+    </div>
+</section>
+
